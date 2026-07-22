@@ -1,0 +1,12 @@
+site,has_groundwater,has_surface_water,has_soil,has_air,tables
+100003071,False,False,False,False,33
+HRS DOCUMENTATION Delfasco Forge,True,True,True,True,61
+HRS DOCUMENTATION RECORD Schroud Property,False,True,False,False,37
+HRS Kokomo Contaminated Ground Water Plume,True,False,False,False,42
+HRS Post and Lumber Preserving Co. Inc.,True,True,True,True,23
+HRS SCORING DOCUMENT Highway 3 PCE,False,True,True,True,42
+HRS SCORING DOCUMENT Pioneer Metal Finishing Inc,True,True,True,True,44
+HRS Scoring document for Afterthought Mine,True,True,True,False,154
+HRS Spring Park Municipal Well Field,True,True,True,True,27
+HRS scoring document ORANGE COUNTY NORTH BASIN-1,True,True,True,False,110
+HRS scoring document ORANGE COUNTY NORTH BASIN,True,True,True,False,110

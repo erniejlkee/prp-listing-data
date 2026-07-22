@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: >-
+  Data and code for "Liable Without Control: A Risk-Economic Framework
+  for Managing a Waste Generator's Superfund Liability under Listing
+  Uncertainty"
+authors:
+  - family-names: Kee
+    given-names: Ernie
+    email: erniekee@illinois.edu
+    affiliation: >-
+      Department of Nuclear, Plasma & Radiological Engineering,
+      University of Illinois Urbana-Champaign
+  - family-names: Miller
+    given-names: Karen
+    affiliation: GREEN Environmental Consulting, Inc.
+  - family-names: Choi
+    given-names: Hojun
+    affiliation: >-
+      Division of Economics and Business, Colorado School of Mines
+version: 1.0.0
+date-released: 2026-07-22
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX
+repository-code: https://github.com/YOUR-GITHUB-USERNAME/prp-listing-data
+keywords:
+  - CERCLA
+  - Superfund
+  - potentially responsible party
+  - hazardous waste
+  - risk-informed decision making

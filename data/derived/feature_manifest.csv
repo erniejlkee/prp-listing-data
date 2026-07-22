@@ -1,0 +1,13 @@
+domain,feature,source,status
+facility/waste type,ft_*,inventory facility-type text,POPULATED
+geospatial proxy,"dens_cell, dens_3x3",facility coordinates (this script),POPULATED
+geospatial proxy,dist_nearest_listed_km,facility coordinates + linked labels,POPULATED
+jurisdiction,"State, EPA Region",inventory,POPULATED
+HRS groundwater,hrs_depth_to_water_m,USGS / state well logs,HOOK
+HRS groundwater,hrs_sole_source_aquifer,EPA sole-source aquifer polygons,HOOK
+HRS groundwater,hrs_principal_aquifer,USGS principal aquifers,HOOK
+HRS surface water,hrs_dist_surface_water_km,USGS NHD,HOOK
+HRS population target,hrs_pop_within_4mi,US Census blocks,HOOK
+HRS drinking water,hrs_wells_within_4mi,state well databases,HOOK
+HRS soil,hrs_soil_permeability,NRCS SSURGO,HOOK
+waste toxicity weight,tau (per waste code),Hax Chemicals / §302.4 (CERCLA RQ),"AVAILABLE, not yet joined"
