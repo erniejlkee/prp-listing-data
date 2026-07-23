@@ -7,8 +7,9 @@ Supplementary data and analysis code for:
 > Listing Uncertainty.* Submitted to *Reliability Engineering & System
 > Safety* (2026).
 
-Archived release: **DOI: 10.5281/zenodo.XXXXXXX** (placeholder — filled
-after the first Zenodo release).
+Archived release: **DOI:
+[10.5281/zenodo.21502158](https://doi.org/10.5281/zenodo.21502158)**
+(concept DOI — always resolves to the latest version).
 
 All data derive from publicly available U.S. Environmental Protection
 Agency (EPA) sources. No new data were collected and no confidential

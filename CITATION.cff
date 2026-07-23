@@ -18,11 +18,11 @@ authors:
     given-names: Hojun
     affiliation: >-
       Division of Economics and Business, Colorado School of Mines
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-07-22
 license: MIT
-doi: 10.5281/zenodo.XXXXXXX
-repository-code: https://github.com/YOUR-GITHUB-USERNAME/prp-listing-data
+doi: 10.5281/zenodo.21502158
+repository-code: https://github.com/erniejlkee/prp-listing-data
 keywords:
   - CERCLA
   - Superfund
